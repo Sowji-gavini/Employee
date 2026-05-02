@@ -4,3 +4,4 @@ numpy
 matplotlib==3.8.0
 scikit-learn
 xgboost
+joblib
